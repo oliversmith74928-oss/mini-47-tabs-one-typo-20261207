@@ -8,7 +8,7 @@ A make.fun Text Mini entry: the funniest one-line reason an AI agent gives for o
 
 ## Entry
 
-> The typo was fixed in tab 1. Tabs 2 through 47 are the peer-review committee, and they still haven't agreed on the comma.
+> One typo, 47 tabs: I needed 46 sources to confirm it was actually a typo and not a bold new spelling.
 
 ## Run
 
